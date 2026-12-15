@@ -1,0 +1,97 @@
+{
+  "tag": "v2_aug_film_depth",
+  "args": {
+    "epochs": 30,
+    "batch": 16,
+    "lr": 0.0005,
+    "base": 32,
+    "seed": 0,
+    "device": "auto",
+    "tag": "v2_aug_film_depth",
+    "windows": 0,
+    "augment": true,
+    "aug_shift": 0.0,
+    "aug_scale": 2.0,
+    "aug_drop": 0.0,
+    "film": true,
+    "spot_weight": 20.0,
+    "offdisc_weight": 3.0,
+    "bias_weight": 5.0,
+    "depth_weight": 2.0,
+    "depth_thr": -0.6,
+    "depth_margin": 0.05,
+    "thr": -0.6,
+    "eval_every": 6,
+    "eval_limit": 0
+  },
+  "params": 910658,
+  "best_epoch": 24,
+  "best_iou_best": 0.05909836792806241,
+  "best_summary": {
+    "gt_px": 139.6904761904762,
+    "pred_px": 3407.845238095238,
+    "iou": 0.03383138561781268,
+    "contrast_inner": 0.7844213321805,
+    "contrast_matched": 0.6813315221418937,
+    "corr": 0.06063346472409736,
+    "corr_flat": 0.046623239046200436,
+    "iou_best": 0.05909836792806241,
+    "psnr": 14.853052828642356,
+    "n_windows": 84,
+    "n_scored": 84,
+    "n_pred_nonzero": 84
+  },
+  "history": [
+    {
+      "epoch": 6,
+      "iou_best": 0.04940603523373377,
+      "contrast_matched": 0.6039396747946739,
+      "iou": 0.031042672629094818,
+      "pred_px": 4043.035714285714,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.017090539396850242,
+      "psnr": 14.855835008316221
+    },
+    {
+      "epoch": 12,
+      "iou_best": 0.05863824058072285,
+      "contrast_matched": 0.5913675579996336,
+      "iou": 0.033883979517015946,
+      "pred_px": 3666.7738095238096,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.024926989694012424,
+      "psnr": 15.526056698956866
+    },
+    {
+      "epoch": 18,
+      "iou_best": 0.04257890537104755,
+      "contrast_matched": 0.6024334402311415,
+      "iou": 0.02476762052148183,
+      "pred_px": 4140.773809523809,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.026996168630283618,
+      "psnr": 14.5679164986875
+    },
+    {
+      "epoch": 24,
+      "iou_best": 0.05909836792806241,
+      "contrast_matched": 0.6813315221418937,
+      "iou": 0.03383138561781268,
+      "pred_px": 3407.845238095238,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.046623239046200436,
+      "psnr": 14.853052828642356
+    },
+    {
+      "epoch": 30,
+      "iou_best": 0.05759526754577245,
+      "contrast_matched": 0.6841266451492196,
+      "iou": 0.035337296902195,
+      "pred_px": 3251.464285714286,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.04730342544614921,
+      "psnr": 14.898053756754232
+    }
+  ],
+  "checkpoint": "F:\\project_2026\\DDPM\\evaluation\\out\\v2_aug_film_depth.pt"
+}

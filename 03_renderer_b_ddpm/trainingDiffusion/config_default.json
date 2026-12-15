@@ -1,0 +1,29 @@
+{
+  "_description": "Solar Diffusion 训练超参配置文件",
+  "_usage": "python train.py --config config.json",
+
+  "dataset_root": "f:/project_2026/solar_lightcurve_dataset_2",
+  "output_dir": "f:/project_2026/training/checkpoints",
+
+  "image_size": 512,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "cond_dim": 512,
+  "unet_base_channels": 64,
+  "num_timesteps": 1000,
+  "ema_decay": 0.9999,
+
+  "num_workers": 4,
+  "seed": 42,
+  "grad_accum_steps": 1,
+  "max_grad_norm": 1.0,
+
+  "log_interval": 50,
+  "save_interval": 2000,
+  "val_interval": 500,
+  "val_ddim_steps": 50,
+
+  "stage1_steps": 2000,
+  "stage2_steps": 30000,
+  "stage3_steps": 40000
+}

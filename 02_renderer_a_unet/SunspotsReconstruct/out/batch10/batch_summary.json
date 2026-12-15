@@ -1,0 +1,261 @@
+{
+  "n_windows": 10,
+  "n_with_gt": 10,
+  "iou_mean": 0.2538416939316658,
+  "iou_median": 0.25791183324917843,
+  "contrast_mean": 0.8050538644194603,
+  "psnr_mean": 15.418004001515783,
+  "flux_r2_mean": 0.9755228104500817,
+  "empty_mask_windows": 0,
+  "n_counts": {
+    "1": 8,
+    "2": 2
+  },
+  "flags": {
+    "short_window": 10,
+    "sky_repaired": 10,
+    "gt_comparison": 10,
+    "latitude_not_determined": 8,
+    "amplitude_out_of_domain": 7,
+    "n_ambiguous": 2
+  },
+  "windows": [
+    {
+      "window": "20240103_000000",
+      "n": 1,
+      "flux_r2": 0.9982865832137928,
+      "iou": 0.28696594271743814,
+      "psnr": 16.746674371763124,
+      "contrast": 0.7733784168958664,
+      "mask_nonzero_cells": 3213,
+      "sources": [
+        {
+          "cmd_deg": -16.12681370111215,
+          "lat_deg": -1.2906748056411743,
+          "area_msh": 563.06884765625
+        }
+      ],
+      "flags": [
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240113_120000",
+      "n": 2,
+      "flux_r2": 0.9900658805009407,
+      "iou": 0.21132252334262805,
+      "psnr": 12.778305166748215,
+      "contrast": 0.8475465513765812,
+      "mask_nonzero_cells": 5250,
+      "sources": [
+        {
+          "cmd_deg": -47.20198059082031,
+          "lat_deg": -33.409854888916016,
+          "area_msh": 134.6102294921875
+        },
+        {
+          "cmd_deg": -30.62325362021872,
+          "lat_deg": -8.424043655395508,
+          "area_msh": 1051.46240234375
+        }
+      ],
+      "flags": [
+        "short_window",
+        "n_ambiguous",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240117_120000",
+      "n": 2,
+      "flux_r2": 0.99986233648204,
+      "iou": 0.21689342517138227,
+      "psnr": 14.583035629546321,
+      "contrast": 0.7733563221991062,
+      "mask_nonzero_cells": 5477,
+      "sources": [
+        {
+          "cmd_deg": -40.23371887207031,
+          "lat_deg": -32.0494384765625,
+          "area_msh": 1484.479248046875
+        },
+        {
+          "cmd_deg": 66.625034562367,
+          "lat_deg": -28.36444091796875,
+          "area_msh": 1404.525146484375
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240121_120000",
+      "n": 1,
+      "flux_r2": 0.9915984309512272,
+      "iou": 0.1658398101334631,
+      "psnr": 12.556088131192842,
+      "contrast": 0.9164857715368271,
+      "mask_nonzero_cells": 888,
+      "sources": [
+        {
+          "cmd_deg": 34.91264320913851,
+          "lat_deg": -10.658107582763295,
+          "area_msh": 1645.821705624994
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240125_120000",
+      "n": 1,
+      "flux_r2": 0.9929537588211492,
+      "iou": 0.26718222187843643,
+      "psnr": 16.13403664266228,
+      "contrast": 0.8799383267760277,
+      "mask_nonzero_cells": 1808,
+      "sources": [
+        {
+          "cmd_deg": -40.63502502441406,
+          "lat_deg": -5.578598976135254,
+          "area_msh": 291.27825927734375
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "n_ambiguous",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240129_120000",
+      "n": 1,
+      "flux_r2": 0.9964074590029901,
+      "iou": 0.26733462904232985,
+      "psnr": 16.56247372466022,
+      "contrast": 0.8414569869637489,
+      "mask_nonzero_cells": 2172,
+      "sources": [
+        {
+          "cmd_deg": 36.69511413574219,
+          "lat_deg": 9.413232803344727,
+          "area_msh": 433.8861083984375
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240202_120000",
+      "n": 1,
+      "flux_r2": 0.991183853215954,
+      "iou": 0.2039296277388084,
+      "psnr": 13.918377222734136,
+      "contrast": 0.8631586991250515,
+      "mask_nonzero_cells": 4875,
+      "sources": [
+        {
+          "cmd_deg": -23.54869891041232,
+          "lat_deg": -34.428504943847656,
+          "area_msh": 1358.78466796875
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240206_120000",
+      "n": 1,
+      "flux_r2": 0.7977253613680315,
+      "iou": 0.24864144461992044,
+      "psnr": 15.502231633539218,
+      "contrast": 0.7611122541129589,
+      "mask_nonzero_cells": 5642,
+      "sources": [
+        {
+          "cmd_deg": 15.057788466541338,
+          "lat_deg": -37.807106018066406,
+          "area_msh": 1952.56787109375
+        }
+      ],
+      "flags": [
+        "short_window",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240210_120000",
+      "n": 1,
+      "flux_r2": 0.9986864142403548,
+      "iou": 0.30109311021176766,
+      "psnr": 16.556024977321556,
+      "contrast": 0.767194714397192,
+      "mask_nonzero_cells": 6476,
+      "sources": [
+        {
+          "cmd_deg": -2.7129648082829494,
+          "lat_deg": -6.029767990112305,
+          "area_msh": 1236.848876953125
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    },
+    {
+      "window": "20240214_120000",
+      "n": 1,
+      "flux_r2": 0.998458026704338,
+      "iou": 0.36921420446048303,
+      "psnr": 18.842792514989917,
+      "contrast": 0.6269106008112431,
+      "mask_nonzero_cells": 3884,
+      "sources": [
+        {
+          "cmd_deg": -30.487075805664066,
+          "lat_deg": -7.2063093185424805,
+          "area_msh": 726.2142333984375
+        }
+      ],
+      "flags": [
+        "amplitude_out_of_domain",
+        "short_window",
+        "latitude_not_determined",
+        "sky_repaired",
+        "gt_comparison"
+      ]
+    }
+  ]
+}

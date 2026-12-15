@@ -1,0 +1,18 @@
+{
+  "_description": "RTX 4060 8GB — batch=1, grad_accum=8, 检查点+碎片整理",
+  "batch_size": 1,
+  "grad_accum_steps": 8,
+  "lr": 0.0001,
+  "cond_dim": 512,
+  "unet_base_channels": 64,
+  "num_workers": 0,
+  "use_checkpoint": true,
+
+  "log_interval": 25,
+  "save_interval": 2000,
+  "val_interval": 500,
+
+  "stage1_steps": 2000,
+  "stage2_steps": 30000,
+  "stage3_steps": 40000
+}

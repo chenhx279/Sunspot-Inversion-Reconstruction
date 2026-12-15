@@ -1,0 +1,93 @@
+{
+  "generated_by": "recognition/data_validation/compare/run_compare.py",
+  "sources": {
+    "usaf_mwl": {
+      "desc": "NOAA/NCEI usaf_mwl 逐日黑子群报告（目视，1981-2016）",
+      "used_for": "群数 / 经纬度 / 总面积(MSH) / 黑子数"
+    },
+    "hmi_sharp": {
+      "desc": "JSOC hmi.sharp_720s（SDO/HMI，2010-）",
+      "used_for": "仅位置（LON_FWT/LAT_FWT），覆盖全部 5 段"
+    }
+  },
+  "params": {
+    "match_radius_deg": 15.0,
+    "area_floor_msh": 20.0,
+    "per_segment_samples": 10,
+    "n_frames": 50
+  },
+  "stats": {
+    "usaf_mwl": {
+      "n_days": 14,
+      "n_rec": 43,
+      "n_tru": 56,
+      "n_matched": 41,
+      "n_missed": 15,
+      "n_extra": 2,
+      "count_ratio": 0.7678571428571429,
+      "dlon_median": 1.8005807986366662,
+      "dlat_median": 0.6214775843224256,
+      "dsep_median": 1.8204540545112196,
+      "area_ratio_median": 1.0833296991966281,
+      "area_ratio_p16": 0.6093606259555,
+      "area_ratio_p84": 1.4529792082069324,
+      "area_rel_err_median": 0.2979183488341304,
+      "day_area_ratio_median": 0.9154887006446918,
+      "per_seg": {
+        "1": {
+          "n_days": 10,
+          "n_rec": 35,
+          "n_tru": 47,
+          "n_matched": 34
+        },
+        "2": {
+          "n_days": 4,
+          "n_rec": 8,
+          "n_tru": 9,
+          "n_matched": 7
+        }
+      }
+    },
+    "hmi_sharp": {
+      "n_days": 38,
+      "n_groups": 145,
+      "dlon_median": 1.6663109106860006,
+      "dlat_median": 0.4055924021683097,
+      "dsep_median": 1.8432511763754822,
+      "dsep_p90": 8.059112832285486,
+      "frac_within_5deg": 0.7586206896551724,
+      "per_seg": {
+        "1": {
+          "n_groups": 35,
+          "dlon_median": 1.5920896442831705,
+          "dlat_median": 0.2038402759567841,
+          "dsep_median": 1.6154052700147707
+        },
+        "2": {
+          "n_groups": 10,
+          "dlon_median": 5.210433624695103,
+          "dlat_median": 0.9084100531069286,
+          "dsep_median": 5.090963143597911
+        },
+        "3": {
+          "n_groups": 4,
+          "dlon_median": 2.8231823806752168,
+          "dlat_median": 0.4911140492165065,
+          "dsep_median": 2.9147867101468794
+        },
+        "4": {
+          "n_groups": 45,
+          "dlon_median": 1.543259471491531,
+          "dlat_median": 0.4311841650209267,
+          "dsep_median": 1.6595026109511504
+        },
+        "5": {
+          "n_groups": 51,
+          "dlon_median": 1.7570513694941567,
+          "dlat_median": 0.5279665397712723,
+          "dsep_median": 2.3561889333444475
+        }
+      }
+    }
+  }
+}

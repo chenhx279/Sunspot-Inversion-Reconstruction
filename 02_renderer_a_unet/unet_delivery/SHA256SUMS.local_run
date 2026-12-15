@@ -1,0 +1,25 @@
+# Files that differ from, or are absent in, SHA256SUMS.
+# SHA256SUMS itself is the record of the delivery as shipped and is
+# deliberately NOT updated; this file records what local work changed.
+#
+# --- modified ---
+9dda4ea1d09741533b0ebf5057f8ce72646b4b7d5d6eadf4576d14ff768d3a4d  ./README.md
+4a04d245104f1e9ba1cfdd866cd850121448d4f41f9deeed83efcd34c4040836  ./evaluation/data/spot_unet_final.json
+5e9208d9b79a959f8a2fc42e91453afd7aac81dcdb0318d34b19014024a23899  ./evaluation/figures/fig_spot_unet_best.png
+c0e0d4bb4b3cf531be9d6b72983a0914d8f666cd986e0d7e88f40d50394dd175  ./evaluation/figures/fig_spot_unet_compare.png
+38b7229f42423de0bfb89ac9c05cb0c56c838f5516ae78ea689de3d5019eb8e9  ./evaluation/figures/fig_spot_unet_final.png
+a73481fdc1d2734d647195af824c6c4edfe5e798d5d3106c0c709d66d1cf9448  ./evaluation/figures/fig_spot_unet_samples15.png
+#
+# --- added ---
+2829e3d446825b2ade623225ee5bfd7e47dca65c61893947dd222f98bec1e0bb  ./docs/README.md
+587725ec0f5ee67d3e9d3b8b63d3d87d76f94aa9e156021f957aa3f2e63d5edf  ./evaluation/figures/fig_spot_unet_final.pdf
+de462c8a343803245b846cdc722dfcf459668ad9c81ee43cb734d83804d0c8cf  ./evaluation/figures/fig_spot_unet_samples15.pdf
+74139a4782e1fd498ace6e12d844e02677eb456739d40fe664ce637739dca34d  ./evaluation/infer_spot_unet.py
+1f99df06ef9a46fdf86950238277e37a9ffc336627cc0215aca2dc273308e6b0  ./local_inference_out/20240711_120000_f0-4-8-12/metrics.json
+06b1e3a5f442e5dcbecb2d59dc72444f3af1dc8cb70c01eaac07fc3f8efba21d  ./local_inference_out/20240711_120000_f0-4-8-12/panel.png
+44f68fb739df9547a1b99142c0b79809b18880b9383afca005db5ed553bd0bd4  ./local_inference_out/20240711_120000_f0-4-8-12/sample.npz
+d84581db47696331e8cb292f27373a98ca3db295ee3055b7cceb62acb290401b  ./local_inference_out/groups_demo_f0-4-8-12/metrics.json
+dd8bf70edd32597030fa78dfb9811f472f49de5eb448a407efe6c203ca077345  ./local_inference_out/groups_demo_f0-4-8-12/panel.png
+432f9f465fb7caa70bf673e0bb62bc7505b92f6ee01de08852a1770cbb70cc8e  ./local_inference_out/groups_demo_f0-4-8-12/sample.npz
+13710d1ecacabf605eec1ee438483632853d53ada2ed319cf27616901f6795b8  ./local_inference_out/prompt_groups.json
+d500f37c157c0689df313752261e0cb7c9744b2795591824dedda70705304c1a  ./local_inference_out/prompt_tokens.json

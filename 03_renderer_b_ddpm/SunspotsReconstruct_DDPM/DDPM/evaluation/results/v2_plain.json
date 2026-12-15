@@ -1,0 +1,97 @@
+{
+  "tag": "v2_plain",
+  "args": {
+    "epochs": 30,
+    "batch": 32,
+    "lr": 0.0005,
+    "base": 32,
+    "seed": 0,
+    "device": "auto",
+    "tag": "v2_plain",
+    "windows": 0,
+    "augment": false,
+    "aug_shift": 0.02,
+    "aug_scale": 1.6,
+    "aug_drop": 0.25,
+    "film": false,
+    "spot_weight": 20.0,
+    "offdisc_weight": 3.0,
+    "bias_weight": 5.0,
+    "depth_weight": 0.0,
+    "depth_thr": -0.6,
+    "depth_margin": 0.05,
+    "thr": -0.6,
+    "eval_every": 6,
+    "eval_limit": 0
+  },
+  "params": 843010,
+  "best_epoch": 18,
+  "best_iou_best": 0.06026097493340358,
+  "best_summary": {
+    "gt_px": 139.6904761904762,
+    "pred_px": 0.0,
+    "iou": 0.0,
+    "contrast_inner": 0.009638153105264618,
+    "contrast_matched": 0.008925977768571767,
+    "corr": 0.13239142926004974,
+    "corr_flat": 0.13375640042644585,
+    "iou_best": 0.06026097493340358,
+    "psnr": 19.415029925115498,
+    "n_windows": 84,
+    "n_scored": 84,
+    "n_pred_nonzero": 0
+  },
+  "history": [
+    {
+      "epoch": 6,
+      "iou_best": 0.03265616568204365,
+      "contrast_matched": 0.0032623303130993094,
+      "iou": 0.0,
+      "pred_px": 0.0,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.14382690757469443,
+      "psnr": 19.411435136972354
+    },
+    {
+      "epoch": 12,
+      "iou_best": 0.04430939122182323,
+      "contrast_matched": 0.0021789738024641076,
+      "iou": 0.0,
+      "pred_px": 0.0,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.08760923936419858,
+      "psnr": 19.270550262851394
+    },
+    {
+      "epoch": 18,
+      "iou_best": 0.06026097493340358,
+      "contrast_matched": 0.008925977768571767,
+      "iou": 0.0,
+      "pred_px": 0.0,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.13375640042644585,
+      "psnr": 19.415029925115498
+    },
+    {
+      "epoch": 24,
+      "iou_best": 0.05673356758778667,
+      "contrast_matched": 0.006529691167034322,
+      "iou": 0.0,
+      "pred_px": 0.0,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.201098191905263,
+      "psnr": 19.49759032863961
+    },
+    {
+      "epoch": 30,
+      "iou_best": 0.05469608561665319,
+      "contrast_matched": 0.006403813358008934,
+      "iou": 0.0,
+      "pred_px": 0.0,
+      "gt_px": 139.6904761904762,
+      "corr_flat": 0.22207076307551182,
+      "psnr": 19.5198898825503
+    }
+  ],
+  "checkpoint": "F:\\project_2026\\DDPM\\evaluation\\out\\v2_plain.pt"
+}

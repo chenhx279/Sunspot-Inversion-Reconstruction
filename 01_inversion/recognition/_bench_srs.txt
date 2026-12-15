@@ -1,0 +1,23 @@
+﻿rows for 20150101: 0
+Empty DataFrame
+Columns: [group_id, x_pix, y_pix, lon, lat, area_umbra_msh, area_penumbra_msh, area_spot_msh]
+Index: []
+E:\miniForge\envs\sunpy\python.exe : Traceback (most recent call last):
+所在位置 行:2 字符: 33
++ ... ecognition; E:\miniForge\envs\sunpy\python.exe _bench_srs.py 2>&1 | O ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\project_2026\recognition\_bench_srs.py", line 24, in <module>
+    path = sub["path"].iloc[0]
+           ~~~~~~~~~~~~~~~~^^^
+  File "E:\miniForge\envs\sunpy\Lib\site-packages\pandas\core\indexing.py", line 1207, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\miniForge\envs\sunpy\Lib\site-packages\pandas\core\indexing.py", line 1773, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "E:\miniForge\envs\sunpy\Lib\site-packages\pandas\core\indexing.py", line 1706, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds

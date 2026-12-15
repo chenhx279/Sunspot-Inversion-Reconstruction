@@ -1,0 +1,14 @@
+{
+  "bad_fraction": 0.2987845540046692,
+  "i0_good": 1.0000178813934326,
+  "i0_naive": 1.0000178813934326,
+  "min_good": -0.7215622067451477,
+  "min_naive": -1.0000178813934326,
+  "frac_below_good": 0.000553131103515625,
+  "frac_below_naive": 0.3012351989746094,
+  "rim_pixels": 3896,
+  "rim_naive_dark": 3896,
+  "rim_good_dark": 0,
+  "interior_naive_dark": 18619,
+  "interior_good_dark": 145
+}

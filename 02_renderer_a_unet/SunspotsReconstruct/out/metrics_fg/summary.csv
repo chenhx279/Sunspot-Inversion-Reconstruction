@@ -1,0 +1,3 @@
+renderer,psnr_disc,psnr_null_disc,psnr_null,psnr_spot,psnr_gap,skill_spot,crr,leak,mae_spot,rmse_flat,centroid_frac,hit_rate,gt_px,pred_px
+unet,18.4901,18.8271,13.2499,11.3842,6.3176,-0.6449,-0.0121,0.9995,0.8395,0.0922,0.7058,0.0000,83.5000,8.0000
+ddpm,17.0976,18.8271,14.0358,13.8596,3.4718,-0.3140,-0.0044,0.9979,0.6227,0.0973,0.4716,0.0625,83.5000,20.0000
